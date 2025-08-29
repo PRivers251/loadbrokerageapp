@@ -7,15 +7,19 @@
     <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
     <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
     <link rel="stylesheet" href="~/LoadBrokerageApp.styles.css" asp-append-version="true" />
-    <link rel="stylesheet" href="~/css/custom-styles.css" />
+    <link rel="stylesheet" href="./_Layout.cshtml.css" asp-append-version="true"/>
+    <link rel="stylesheet" href="~/css/custom-styles.css" asp-append-version="true" />
 </head>
 <body>
     <header>
-        <nav id="my-navbar" class="navbar navbar-expand-sm navbar-light navbar-toggleable-sm bg-white border-bottom box-shadow mb-3">
+        <nav id="my-navbar" class="navbar navbar-expand-sm navbar-toggleable-sm bg-white border-bottom box-shadow mb-3">
             <div class="container-fluid">
-                <a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index">LoadBroker</a>
+                <a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index">
+                    <img class="logo-img" src="/images/pdr_logo.png"
+                </a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
-                        aria-expanded="false" aria-label="Toggle navigation">
+                        aria-expanded="false" aria-label="Toggle navigation"
+                        >
                     <span class="navbar-toggler-icon"></span>
                 </button>
                 <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
@@ -26,12 +30,12 @@
                         <li class="nav-item">
                             <a class="nav-link" asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
                         </li>
-                        <li class="nav-item register-button nav-color">
-                            <a class="nav-link" asp-area="" asp-controller="Shipper" asp-action="NewShipper">New Shipper Registration</a>
+                        <li class="nav-item">
+                            <a class="nav-link register-button" asp-area="" asp-controller="Shipper" asp-action="NewShipper">New Shipper Registration</a>
                         </li>
 
-                        <li class="nav-item register-button nav-color">
-                            <a class="nav-link" asp-area="" asp-controller="Carrier" asp-action="NewCarriers">New Carrier Registration</a>
+                        <li class="nav-item">
+                            <a class="nav-link register-button" asp-area="" asp-controller="Carrier" asp-action="NewCarriers">New Carrier Registration</a>
                         </li>
                     </ul>
                 </div>

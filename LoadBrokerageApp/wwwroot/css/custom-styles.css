@@ -1,9 +1,46 @@
+/* @import url("../../Views/Shared/_Layout.cshtml.css"); */
 
-
+:root {
+    --primary-color: black;
+    --secondary-color: #4F6FFB;
+}
 
 .nav-link {
     color: var(--accent-one);
 }
+
+.register-button {
+  border: 1px solid black;
+  width: fit-content;
+  border-radius: 3px;
+  padding-inline: .3rem;
+}
+
+li > a.register-button:hover {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+.btn-primary {
+  background-color: black;
+  border-color: black;
+}
+
+.btn-primary:hover {
+    background-color: white;
+    color: var(--my-color);
+    border-color: black;
+}
+
+.btn-outline-secondary {
+    color: var(--primary-color);
+}
+
+.btn-outline-secondary:hover {
+    color: white;
+    background-color: var(--secondary-color);
+}
+
 .nav-link:hover {
     color: lightgray
 }
@@ -15,20 +52,16 @@
     color: lightgray;
 }
 
-/* .nav-item {
-    margin-inline: 2rem;
-} */
-
-#my-navbar.navbar-light .navbar-toggler-icon {
+.navbar-toggler-icon {
     background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%280, 0, 0, 1%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
 }
 
-#my-navbar.navbar.navbar-light a {
-    color: black !important;
+.navbar-light a {
+    color: black;
 }
 
-#my-navbar.navbar-light .navbar-toggler {
-    border-color: var(--accent-one)
+.navbar-toggler {
+    border-color: var(--primary-color)
 }
 
 #my-navbar .nav-item {
